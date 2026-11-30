@@ -11,6 +11,6 @@ public record CitaRequest(
         @Schema(example = "1") @NotNull Integer odontologoId,
         @Schema(example = "1") @NotNull Integer consultorioId,
         @Schema(example = "2026-12-15") @NotNull LocalDate fecha,
-        @Schema(type = "string", example = "09:00") @NotNull LocalTime horaInicio,
-        @Schema(type = "string", example = "09:30") @NotNull LocalTime horaFin) {
+        @Schema(type = "string", example = "11:00") @NotNull LocalTime horaInicio,
+        @Schema(type = "string", example = "11:30") @NotNull LocalTime horaFin) {
 }

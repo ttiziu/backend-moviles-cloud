@@ -38,7 +38,7 @@ public class SecurityConfig {
                 .csrf(c -> c.disable()) // API sin cookies: el token va en el header Authorization
                 .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(a -> a
-                        .requestMatchers("/api/auth/login", "/swagger-ui.html", "/swagger-ui/**",
+                        .requestMatchers("/", "/api/auth/login", "/swagger-ui.html", "/swagger-ui/**",
                                 "/v3/api-docs/**", "/actuator/health").permitAll()
                         .anyRequest().authenticated())
                 .oauth2ResourceServer(o -> o.jwt(j -> j.jwtAuthenticationConverter(converter)))
